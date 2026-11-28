@@ -1,0 +1,2 @@
+// greska: u obrascu su dozvoljeni samo broj ili ime
+f(n + 1) = 2

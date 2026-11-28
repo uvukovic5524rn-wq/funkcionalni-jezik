@@ -1,0 +1,2 @@
+// greska: iza = nema izraza
+f(n) =

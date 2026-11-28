@@ -1,0 +1,2 @@
+// greska: prazan obrazac pre zareza
+f(, n) = 1

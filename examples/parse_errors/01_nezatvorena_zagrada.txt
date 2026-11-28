@@ -1,0 +1,2 @@
+// greska: fali ) posle izraza
+f(n) = (n + 1

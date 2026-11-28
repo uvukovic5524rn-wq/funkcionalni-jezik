@@ -1,0 +1,14 @@
+Zapis:
+    { X } znači nula ili više ponavljanja, a [ X ] opcioni deo.
+    IDENT, INT, REAL i EOF su tokeni koje daje leksička analiza.
+    Razmaci, novi redovi i komentari (// do kraja reda) se preskaču tokom leksičke analize.
+
+program     = { definicija } EOF ;
+definicija  = IDENT "(" obrazac { "," obrazac } ")" "=" izraz ;
+obrazac     = INT | REAL | IDENT ;
+
+izraz       = clan { ( "+" | "-" ) clan } ;
+clan        = faktor { ( "*" | "/" | "%" ) faktor } ;
+faktor      = "-" faktor | primarni ;
+primarni    = INT | REAL | poziv | IDENT | "(" izraz ")" ;
+poziv       = IDENT "(" [ izraz { "," izraz } ] ")" ;

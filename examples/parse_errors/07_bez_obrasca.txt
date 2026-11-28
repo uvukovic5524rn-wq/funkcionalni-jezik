@@ -1,0 +1,2 @@
+// greska: funkcija mora imati bar jedan obrazac
+f() = 1

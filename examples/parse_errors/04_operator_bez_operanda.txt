@@ -1,0 +1,2 @@
+// greska: operator + nema desni operand
+f(n) = n +

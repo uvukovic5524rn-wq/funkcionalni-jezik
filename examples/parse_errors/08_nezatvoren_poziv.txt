@@ -1,0 +1,2 @@
+// greska: poziv funkcije nije zatvoren
+f(n) = g(n, 1
