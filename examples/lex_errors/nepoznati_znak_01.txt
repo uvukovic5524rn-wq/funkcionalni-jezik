@@ -1,0 +1,2 @@
+// greska: znak @ ne postoji u jeziku
+f(n) = n @ 2

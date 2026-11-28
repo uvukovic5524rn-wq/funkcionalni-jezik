@@ -1,0 +1,2 @@
+// greska: realan broj mora imati cifre iza tacke
+f(n) = 3.

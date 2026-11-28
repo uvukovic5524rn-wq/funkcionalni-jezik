@@ -1,0 +1,2 @@
+// greska: ceo broj ne staje u int
+f(n) = 2147483648
