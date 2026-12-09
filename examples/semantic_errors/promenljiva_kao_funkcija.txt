@@ -1,0 +1,2 @@
+// greska: n je promenljiva iz obrasca, a ne funkcija, pa se ne moze pozvati
+f(n) = n(2)

@@ -1,6 +1,7 @@
 import sys
 from lekser import Lekser, LeksickaGreska
 from parser import Parser, SintaksnaGreska
+from semanticka import Analizator
 from ast_cvorovi import ispisi
 
 def main():
@@ -14,6 +15,13 @@ def main():
         stablo = Parser(tokeni).parse()
     except (LeksickaGreska, SintaksnaGreska) as e:
         print(e)
+        return 1
+    greske, upozorenja = Analizator(stablo).analiziraj()
+    for g in greske:
+        print(g)
+    for u in upozorenja:
+        print(u)
+    if greske:
         return 1
     print(ispisi(stablo))
     return 0

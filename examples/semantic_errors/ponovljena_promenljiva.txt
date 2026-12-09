@@ -1,0 +1,2 @@
+// greska: ista promenljiva a se javlja dva puta u obrascima jedne klauzule
+f(a, a) = a

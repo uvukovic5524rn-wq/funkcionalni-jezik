@@ -20,6 +20,7 @@ def primeri(folder):
     return putanje
 
 class TestStablo(unittest.TestCase):
+    
     def test_prazan_program(self):
         self.assertEqual(parsiraj("").definicije, [])
         self.assertEqual(parsiraj("// samo komentar\n").definicije, [])
@@ -110,6 +111,7 @@ class TestGreske(unittest.TestCase):
         self.proveri("f(n) n + 1", "Sintaksna greška 1:6")
 
 class TestPrimeri(unittest.TestCase):
+
     def test_svi_ispravni_primeri_prolaze(self):
         for putanja in primeri("valid"):
             with self.subTest(fajl=os.path.basename(putanja)):

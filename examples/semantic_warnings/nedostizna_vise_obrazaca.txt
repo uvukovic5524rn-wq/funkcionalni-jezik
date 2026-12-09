@@ -1,0 +1,3 @@
+// upozorenje: prva klauzula hvata sve parove, pa se druga nikad ne primenjuje
+f(a, b) = a
+f(0, 0) = 1

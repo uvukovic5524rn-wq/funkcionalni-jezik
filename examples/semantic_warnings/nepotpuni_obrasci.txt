@@ -1,0 +1,3 @@
+// upozorenje: nijedna klauzula nema same promenljive, pa f ne pokriva sve vrednosti (npr. f(5))
+f(0) = 1
+f(1) = 2

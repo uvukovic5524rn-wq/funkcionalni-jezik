@@ -1,0 +1,3 @@
+// upozorenje: obe klauzule imaju isti obrazac 0, pa se druga nikad ne primenjuje
+f(0) = 1
+f(0) = 2

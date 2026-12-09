@@ -1,0 +1,2 @@
+// greska: poziva se funkcija g koja nije definisana
+f(n) = g(n)

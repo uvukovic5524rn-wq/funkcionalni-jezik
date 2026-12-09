@@ -1,0 +1,3 @@
+// greska: n vazi samo u drugoj klauzuli, u prvoj ne postoji
+f(0) = n
+f(n) = n * 2

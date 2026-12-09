@@ -1,0 +1,2 @@
+// greska: f je funkcija, a ne vrednost, pa se ne sme koristiti bez poziva
+f(n) = f

@@ -1,0 +1,2 @@
+// greska: promenljiva m nije uvedena ni u jednom obrascu ove klauzule
+f(n) = n + m

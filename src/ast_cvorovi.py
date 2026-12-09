@@ -2,7 +2,6 @@ from dataclasses import dataclass
 from typing import List, Union
 from tokeni import Token
 
-
 @dataclass(frozen=True)
 class ObrazacBroj:
     token: Token
@@ -10,7 +9,7 @@ class ObrazacBroj:
 @dataclass(frozen=True)
 class ObrazacPromenljiva:
     token: Token
-
+    
 Obrazac = Union[ObrazacBroj, ObrazacPromenljiva]
 
 @dataclass(frozen=True)

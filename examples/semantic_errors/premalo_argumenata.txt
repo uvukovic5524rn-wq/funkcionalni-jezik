@@ -1,0 +1,3 @@
+// greska: zbir ima dva obrasca, a poziva se sa jednim argumentom
+zbir(a, b) = a + b
+f(n) = zbir(n)
